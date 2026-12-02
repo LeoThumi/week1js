@@ -1,8 +1,9 @@
-# Simple form page
+# Personal Details Page
 
-A static form element with js logic to handle the data entered by the user and display it.
+A responsive static page that saves a user's name and age in the browser, then displays a personalized greeting.
 
-## Techstack
-HTML5
-TailwindCSS
-Javascript
+## Project files
+
+- `index.html` — accessible form and results structure.
+- `style.css` — responsive page styling.
+- `script.js` — form handling, local storage, age calculation, and quote loop.
