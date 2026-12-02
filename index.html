@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Your details</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="script.js" defer></script>
+</head>
+<body class="min-h-screen bg-gray-100 flex items-center justify-center">
+    <main class="w-full max-w-sm space-y-5 rounded-lg bg-white p-6 shadow-md">
+        <h1 id="greeting" class="text-2xl font-semibold text-gray-800">Your details</h1>
+        <form id="user-form" class="space-y-5">
+            <div>
+                <label for="user-name" class="mb-1 block text-sm font-medium text-gray-700">Name</label>
+                <input id="user-name" name="name" type="text" required class="w-full rounded-md border border-gray-300 px-3 py-2 focus:border-blue-500 focus:outline-none focus:ring-2 focus:ring-blue-200">
+            </div>
+            <div>
+                <label for="birth-date" class="mb-1 block text-sm font-medium text-gray-700">Date of birth</label>
+                <input id="birth-date" name="birthDate" type="date" required class="w-full rounded-md border border-gray-300 px-3 py-2 focus:border-blue-500 focus:outline-none focus:ring-2 focus:ring-blue-200">
+            </div>
+            <button type="submit" class="w-full rounded-md bg-blue-600 px-4 py-2 font-medium text-white hover:bg-blue-700 focus:outline-none focus:ring-2 focus:ring-blue-500 focus:ring-offset-2">Save details</button>
+        </form>
+        <p id="age"></p>
+        <p id="access"></p>
+        <div id="quotes"></div>
+    </main>
+</body>
+</html>
