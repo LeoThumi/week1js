@@ -1,4 +1,4 @@
-const STORAGE_KEY = "zindua";
+const STORAGE_KEY = "zinduaUser";
 
 function initializeForm() {
 	const form = document.querySelector("#user-form");
@@ -57,4 +57,10 @@ function initializeForm() {
 		quote.textContent = "Tomorrow is not guaranteed";
 		quotes.appendChild(quote);
 	}
+}
+
+if (document.readyState === "loading") {
+	document.addEventListener("DOMContentLoaded", initializeForm);
+} else {
+	initializeForm();
 }
